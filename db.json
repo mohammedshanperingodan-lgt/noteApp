@@ -1,0 +1,31 @@
+{
+  "notes": [
+    {
+      "id": "1",
+      "title": "React Learning",
+      "content": "Learning Context API and Axios.",
+      "color": "#d1e7dd",
+      "tags": [
+        "React",
+        "Learning"
+      ],
+      "archived": false,
+      "stock": 1,
+      "createdAt": "2026-12-29T09:00:00.000Z",
+      "updatedAt": "2026-12-29T09:00:00.000Z"
+    },
+    {
+      "title": "shan",
+      "content": "hi my name is muhammed shan",
+      "color": "#f21876",
+      "tags": [
+        "ekdmcdlsmxwls"
+      ],
+      "archived": false,
+      "stock": 1,
+      "createdAt": "2026-12-29T05:11:46.633Z",
+      "updatedAt": "2026-12-29T05:11:46.633Z",
+      "id": "fP8mIyL"
+    }
+  ]
+}
